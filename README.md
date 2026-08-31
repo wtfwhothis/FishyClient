@@ -2,7 +2,7 @@
 
 A MelonLoader mod for **How to Fish** (Dazed Games), built for messing about in private lobbies with friends.
 
-68 features across eight categories, an in-game menu with search, per-feature hotkeys, saveable profiles,
+70 features across eight categories, an in-game menu with search, per-feature hotkeys, saveable profiles,
 and English/French localisation.
 
 > **Play nice.** Many of these features reach into other players' sessions — teleporting them, taking their
@@ -63,6 +63,8 @@ amber and the status strip tells you which side you are on, so you are never lef
 | Extended Reach | Client | Grab items from much further away |
 | Ghost Mode | Client | Refuses every source of damage — works without hosting |
 | God Mode | Host | The game's own global god mode |
+| Aimbot | Client | Pulls the camera onto the nearest fish or player in the cone |
+| Silent Aim | Client | Redirects shots onto the target without moving the camera |
 | Rapid Fire | Client | Fire-rate cap, infinite ammo, instant reload |
 | Recoil Control | Client | Recoil, spread and projectiles per shot |
 | Melee Speed | Client | Swing speed and reach |
@@ -115,7 +117,7 @@ amber and the status strip tells you which side you are on, so you are never lef
 | Feature | Scope | What it does |
 |---|---|---|
 | Camera | Client | FOV and sensitivity past the in-game sliders |
-| Radar | Client | Overlay of nearby fish and players |
+| ESP | Client | Boxes, tracers and labels on fish and players through walls |
 | Third Person | Client | Pulls the camera back |
 | Visual Effects | Client | Saturation, contrast, disco |
 | Skin Changer | Client | Any skin on your item or the boat — everyone sees it |
