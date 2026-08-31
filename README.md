@@ -1,5 +1,8 @@
 # FishyClient
 
+<img width="1657" height="949" alt="21b065a8-b409-4a0a-9ee0-0ecedd859169" src="https://github.com/user-attachments/assets/8724d09b-a5b3-4886-8811-88a68d9211a7" />
+
+
 A MelonLoader mod for **How to Fish** (Dazed Games), built for messing about in private lobbies with friends.
 
 70 features across eight categories, an in-game menu with search, per-feature hotkeys, saveable profiles,
