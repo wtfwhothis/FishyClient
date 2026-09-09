@@ -177,6 +177,41 @@ namespace FishyClient.Localization.Locales
             ["option.camera.overrideSensitivity"] = "Forcer la sensibilité",
             ["option.camera.sensitivity"] = "Sensibilité",
 
+            ["feature.disableHeadBob"] = "Désactiver le balancement",
+            ["feature.disableHeadBob.description"] = "Supprime le balancement de la caméra quand tu marches. Coupe aussi les bruits de pas liés à ce balancement, car le jeu les lit dans la même méthode. Ne touche que ta propre caméra.",
+
+            ["feature.disableCameraSway"] = "Désactiver l'inclinaison",
+            ["feature.disableCameraSway.description"] = "Garde la caméra stable en supprimant l'inclinaison liée aux déplacements : le roulis quand tu straffes et l'inclinaison quand tu tombes. Ne touche que ta propre caméra.",
+
+            ["feature.disableScreenShake"] = "Désactiver les secousses",
+            ["feature.disableScreenShake.description"] = "Supprime les secousses de caméra liées aux explosions, au boss et aux autres sources. Ne touche que ta propre caméra ; l'arme dans tes mains garde son propre mouvement.",
+
+            ["feature.disableWaterSplash"] = "Désactiver les éclaboussures",
+            ["feature.disableWaterSplash.description"] = "Supprime les particules d'éclaboussure quand quelque chose touche l'eau : projectiles, objets, appâts, sauts de nage, sillage et écume d'hélice du bateau. Les sons d'éclaboussure restent.",
+
+            ["feature.smoothCamera"] = "Caméra fluide",
+            ["feature.smoothCamera.description"] = "Amortit les variations de hauteur de ta caméra : monter sur une bosse ou une marche ne fait plus sauter ta vue. Ne touche que ta propre caméra.",
+            ["option.smoothCamera.smoothing"] = "Lissage",
+            ["option.smoothCamera.smoothYaw"] = "Rotation douce",
+            ["option.smoothCamera.smoothYaw.description"] = "Amortit la rotation horizontale à la souris : les coups de tête glissent au lieu de claquer. Ajoute volontairement un peu de latence.",
+
+            ["feature.steadyTool"] = "Outil stable",
+            ["feature.steadyTool.description"] = "Maintient l'objet parfaitement stable : pas de balancement ou de roulis quand tu tournes la tête, pas de roulis quand tu te déplaces de côté, et pas de tremblement du poignet quand tu bouges la souris. Viser avec la lunette fait déjà pareil.",
+
+            ["feature.lockAdsFov"] = "Verrouiller le FOV en visée",
+            ["feature.lockAdsFov.description"] = "Maintient le FOV de la caméra inchangé quand tu vises, pour que l'écran ne zoome plus quand tu épaules ton arme. La sensibilité de visée reste elle aussi inchangée.",
+
+            ["feature.reducePostEffects"] = "Réduire les effets post",
+            ["feature.reducePostEffects.description"] = "Désactive les effets du pipeline de rendu qui déclenchent le mal des transports. Les effets sont trouvés dans les volumes de la scène au runtime et restaurés quand tu éteins.",
+            ["option.reducePostEffects.disableMotionBlur"] = "Désactiver le flou de mouvement",
+            ["option.reducePostEffects.disableChromaticAberration"] = "Désactiver l'aberration chromatique",
+            ["option.reducePostEffects.disableFilmGrain"] = "Désactiver le grain de pellicule",
+            ["option.reducePostEffects.disableDepthOfField"] = "Désactiver la profondeur de champ",
+            ["option.reducePostEffects.disableVignette"] = "Désactiver la vignette",
+
+            ["feature.comfortPack"] = "Pack confort",
+            ["feature.comfortPack.description"] = "Un seul interrupteur pour tout : le balancement de la tête, le roulis de caméra, les secousses, le lissage de caméra, l'outil stable, les éclaboussures, le balancement des arbres et l'aplatissement des vagues s'activent ensemble. Éteindre restaure ton réglage précédent.",
+
             ["feature.esp"] = "ESP",
             ["feature.esp.description"] = "Dessine les poissons et les joueurs à travers le décor, avec boîtes, traceurs et étiquettes.",
             ["option.esp.showFish"] = "Afficher les poissons",
@@ -379,6 +414,12 @@ namespace FishyClient.Localization.Locales
             ["feature.tsunami.description"] = "Fait monter les vagues. Toucher à la physique désynchronise tes objets par rapport aux autres, donc le mode visuel est le mode sûr.",
             ["option.tsunami.waveHeight"] = "Hauteur des vagues",
             ["option.tsunami.visualOnly"] = "Visuel uniquement",
+
+            ["feature.flattenWaves"] = "Aplatir les vagues",
+            ["feature.flattenWaves.description"] = "Met la hauteur des vagues à zéro : la mer reste plate et le bateau cesse d'être ballotté par la houle. Entre en conflit avec Tsunami, un seul à la fois.",
+
+            ["feature.disableTreeSway"] = "Geler le balancement des arbres",
+            ["feature.disableTreeSway.description"] = "Fige l'animation du vent sur les arbres, l'herbe, les plantes et les décorations (les shaders Windy). La nature s'immobilise tant que c'est activé, puis revient quand tu éteins.",
 
             ["feature.islandWarp"] = "Saut d'île",
             ["feature.islandWarp.description"] = "Déplace toute la partie vers une autre île. Appartient au serveur, donc il faut héberger.",

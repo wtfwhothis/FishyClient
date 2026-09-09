@@ -108,7 +108,7 @@ namespace FishyClient.Features.Player.ItemGiver
             var origin = (bool)camera ? camera.transform : local.Transform;
             var position = origin.position + origin.forward * SpawnDistance;
 
-            local.Hands.PrepareForPurchasedItem(identifier);
+            local.Hands.PrepareForItemPickup(identifier);
             Server.Instance.BuyItem(
                 identifier,
                 local,
