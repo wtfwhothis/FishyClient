@@ -5,7 +5,7 @@
 
 A MelonLoader mod for **How to Fish** (Dazed Games), built for messing about in private lobbies with friends.
 
-70 features across eight categories, an in-game menu with search, per-feature hotkeys, saveable profiles,
+81 features across eight categories, an in-game menu with search, per-feature hotkeys, saveable profiles,
 and English/French localisation.
 
 > **Play nice.** Many of these features reach into other players' sessions — teleporting them, taking their
@@ -110,6 +110,8 @@ amber and the status strip tells you which side you are on, so you are never lef
 | Time Scale | Client | Slows or speeds the world locally |
 | Boat Hijack | Client | Take the wheel from anywhere |
 | Tsunami | Client | Raises the waves |
+| Flatten Waves | Client | Sets the wave height to zero so the sea stays flat and the boat stops heaving (conflicts with Tsunami) |
+| Disable Tree Sway | Client | Freezes the wind animation on trees, grass and plants (the Windy shaders) |
 | Match Settings | Host | Friendly fire, one-shot mode, difficulty |
 | Spawner | Host | Drop creatures in front of you |
 | Seagull Snatch | Host | Send a gull after a body or a held item |
@@ -120,6 +122,15 @@ amber and the status strip tells you which side you are on, so you are never lef
 | Feature | Scope | What it does |
 |---|---|---|
 | Camera | Client | FOV and sensitivity past the in-game sliders |
+| Disable Head Bob | Client | Removes the walk bob on your camera, and the footstep sounds tied to it |
+| Disable Camera Sway | Client | Keeps the camera level, removing the strafe roll and fall tilt |
+| Disable Screen Shake | Client | Removes camera shake from explosions, the boss and other sources |
+| Disable Water Splashes | Client | No splash particles where things hit the water, including boat wake and propeller froth |
+| Smooth Camera | Client | Damps camera height changes so bumps and stairs stop snapping your view; optional smooth turns |
+| Steady Tool | Client | Holds the tool rock-steady while you look around, strafe or move the mouse |
+| Lock ADS FOV | Client | Keeps the FOV unchanged while aiming down sights, so the screen stops zooming in and out |
+| Reduce Post Effects | Client | Disables motion blur, chromatic aberration and film grain, plus depth of field and vignette |
+| Comfort Pack | Client | One switch for the whole motion-sickness set: bob, sway, shake, smoothing, steady tool, splashes, tree sway and waves |
 | ESP | Client | Boxes, tracers and labels on fish and players through walls |
 | Third Person | Client | Pulls the camera back |
 | Visual Effects | Client | Saturation, contrast, disco |
