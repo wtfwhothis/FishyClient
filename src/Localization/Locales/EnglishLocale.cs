@@ -177,6 +177,41 @@ namespace FishyClient.Localization.Locales
             ["option.camera.overrideSensitivity"] = "Override sensitivity",
             ["option.camera.sensitivity"] = "Sensitivity",
 
+            ["feature.disableHeadBob"] = "Disable Head Bob",
+            ["feature.disableHeadBob.description"] = "Stops the walk bob on your camera. Also silences the footstep sounds tied to the bob cycle, since the game plays them from the same method. Only affects your own camera.",
+
+            ["feature.disableCameraSway"] = "Disable Camera Sway",
+            ["feature.disableCameraSway.description"] = "Keeps the camera level by disabling the movement tilt — the roll while strafing and the pitch while falling. Only affects your own camera.",
+
+            ["feature.disableScreenShake"] = "Disable Screen Shake",
+            ["feature.disableScreenShake.description"] = "Removes the camera shake from explosions, the boss and other sources. Only affects your own camera; the weapon in your hands keeps its own shake.",
+
+            ["feature.disableWaterSplash"] = "Disable Water Splashes",
+            ["feature.disableWaterSplash.description"] = "Removes the splash particles where things hit the water — projectiles, items, bait, swim jumps, and the boat's wake and propeller froth. The splash sounds stay.",
+
+            ["feature.smoothCamera"] = "Smooth Camera",
+            ["feature.smoothCamera.description"] = "Damps changes in your camera height, so stepping up a bump or a stair stops snapping your view. Only affects your own camera.",
+            ["option.smoothCamera.smoothing"] = "Smoothing",
+            ["option.smoothCamera.smoothYaw"] = "Smooth turns",
+            ["option.smoothCamera.smoothYaw.description"] = "Gently damps mouse yaw so hard flicks glide instead of snapping. Adds a little input lag by design.",
+
+            ["feature.steadyTool"] = "Steady Tool",
+            ["feature.steadyTool.description"] = "Holds the tool rock-steady: no look-sway bend or roll when you turn your head, no rolling when you strafe, and no wrist wobble when you move the mouse. Aiming down sights already behaves this way.",
+
+            ["feature.lockAdsFov"] = "Lock ADS FOV",
+            ["feature.lockAdsFov.description"] = "Keeps the camera FOV unchanged while aiming down sights, so the screen no longer zooms in and out when you aim. Aim sensitivity is left unchanged as well.",
+
+            ["feature.reducePostEffects"] = "Reduce Post Effects",
+            ["feature.reducePostEffects.description"] = "Switches off render-pipeline effects that trigger motion sickness. The effects are found on the scene volumes at runtime and restored when you turn this off.",
+            ["option.reducePostEffects.disableMotionBlur"] = "Disable motion blur",
+            ["option.reducePostEffects.disableChromaticAberration"] = "Disable chromatic aberration",
+            ["option.reducePostEffects.disableFilmGrain"] = "Disable film grain",
+            ["option.reducePostEffects.disableDepthOfField"] = "Disable depth of field",
+            ["option.reducePostEffects.disableVignette"] = "Disable vignette",
+
+            ["feature.comfortPack"] = "Comfort Pack",
+            ["feature.comfortPack.description"] = "One switch for the whole stack: head bob, camera sway, screen shake, camera smoothing, steady tool, water splashes, tree sway and wave flattening all come on together. Turning it off restores what you had before.",
+
             ["feature.esp"] = "ESP",
             ["feature.esp.description"] = "Draws fish and players through the world, with boxes, tracers and labels.",
             ["option.esp.showFish"] = "Show fish",
@@ -379,6 +414,12 @@ namespace FishyClient.Localization.Locales
             ["feature.tsunami.description"] = "Raise the waves. Touching the physics desyncs your items against everyone else's view, so the visual mode is the safe one.",
             ["option.tsunami.waveHeight"] = "Wave height",
             ["option.tsunami.visualOnly"] = "Visual only",
+
+            ["feature.flattenWaves"] = "Flatten Waves",
+            ["feature.flattenWaves.description"] = "Sets the wave height to zero, so the sea stays flat and the boat stops heaving on the swell. Conflicts with Tsunami, so only one can run at a time.",
+
+            ["feature.disableTreeSway"] = "Disable Tree Sway",
+            ["feature.disableTreeSway.description"] = "Freezes the wind animation on trees, grass, plants and decorations (the Windy shaders). Nature goes still while it's on and comes back when you turn it off.",
 
             ["feature.islandWarp"] = "Island Warp",
             ["feature.islandWarp.description"] = "Move the whole lobby to another island. Server owned, so it needs you to host.",
